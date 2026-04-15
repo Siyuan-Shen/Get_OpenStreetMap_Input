@@ -1,0 +1,1 @@
+RoadDensity_nearest_distance_outdir = '/my-projects/Projects/PM25_Speices_DL_2023/data/input_variables_map/OpenStreetMap_RoadDensity_NearestDistances_forEachPixels_input/'

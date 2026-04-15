@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Job output logs
+job_output/
+
+# Data files (large binary/netcdf/numpy — do not commit)
+*.npy
+*.nc
+*.shp
+*.dbf
+*.shx
+*.prj
+*.cpg
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
